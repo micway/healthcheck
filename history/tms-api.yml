@@ -1,7 +1,7 @@
 url: $TMS_API_PROD_HEALTH_URL
 status: up
 code: 204
-responseTime: 713
-lastUpdated: 2026-12-09T07:30:12.039Z
+responseTime: 831
+lastUpdated: 2026-12-10T11:07:25.199Z
 startTime: 2025-04-10T14:32:02.169Z
 generator: Upptime <https://github.com/upptime/upptime>
