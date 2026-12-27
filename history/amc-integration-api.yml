@@ -1,7 +1,7 @@
 url: $AMC_INTEGRATION_API_PROD_HEALTH_URL
 status: up
 code: 200
-responseTime: 551
-lastUpdated: 2026-12-23T03:16:51.253Z
+responseTime: 617
+lastUpdated: 2026-12-27T02:26:46.653Z
 startTime: 2025-04-10T14:34:40.947Z
 generator: Upptime <https://github.com/upptime/upptime>
